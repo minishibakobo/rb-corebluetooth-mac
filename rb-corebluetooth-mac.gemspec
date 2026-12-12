@@ -12,12 +12,12 @@ Gem::Specification.new do |spec|
   spec.description = "rb-corebluetooth-mac drives Apple's CoreBluetooth framework " \
     "from Ruby via a Swift native extension, exposing scan / connect / discover / " \
     "read / write / notify so a macOS host can act as a BLE central."
-  spec.homepage = "https://github.com/bash0C7/rb-corebluetooth-mac"
+  spec.homepage = "https://github.com/minishibakobo/rb-corebluetooth-mac"
   spec.license = "MIT"
   spec.required_ruby_version = ">= 4.0"
 
   spec.metadata["homepage_uri"] = spec.homepage
-  spec.metadata["source_code_uri"] = "https://github.com/bash0C7/rb-corebluetooth-mac"
+  spec.metadata["source_code_uri"] = "https://github.com/minishibakobo/rb-corebluetooth-mac"
 
   gemspec = File.basename(__FILE__)
   spec.files = IO.popen(%w[git ls-files -z], chdir: __dir__, err: IO::NULL) do |ls|
