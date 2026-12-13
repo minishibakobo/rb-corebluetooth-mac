@@ -13,7 +13,7 @@ Apple CoreBluetooth (BLE central) for Ruby on macOS. Scans, connects, discovers,
 Install from source:
 
 ```bash
-git clone https://github.com/bash0C7/rb-corebluetooth-mac.git
+git clone https://github.com/minishibakobo/rb-corebluetooth-mac.git
 cd rb-corebluetooth-mac
 bundle install
 bundle exec rake compile
